@@ -27,4 +27,6 @@ Press P or Esc to pause.
 
 ## Run it yourself
 
-Open `index.html` in a browser. There is nothing to install, but you need an internet connection: the page loads [Three.js](https://threejs.org) and its fonts from the web.
+Open `index.html` in a browser. There is nothing to install. Its fonts load from the web.
+
+The 3D engine, [Three.js](https://threejs.org) r128 (MIT licence), is included as `three.min.js`.
